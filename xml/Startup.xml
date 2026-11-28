@@ -1,5 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
-	<onload>ReplaceWindow($INFO[System.StartupWindow])</onload>
-	<controls />
+	<onload>AlarmClock(DuskmateStartup,ReplaceWindow($INFO[System.StartupWindow]),00:01,silent)</onload>
+	<onunload>CancelAlarm(DuskmateStartup,silent)</onunload>
+	<controls>
+		<control type="image">
+			<include>FullScreenDimensions</include>
+			<texture>duskmate/background.png</texture>
+			<aspectratio>scale</aspectratio>
+		</control>
+		<control type="image">
+			<centerleft>50%</centerleft>
+			<top>292</top>
+			<width>260</width>
+			<height>116</height>
+			<aspectratio align="center" aligny="center">keep</aspectratio>
+			<texture>duskmate/logo.png</texture>
+		</control>
+		<control type="label">
+			<centerleft>50%</centerleft>
+			<top>458</top>
+			<width>1000</width>
+			<height>68</height>
+			<align>center</align>
+			<aligny>center</aligny>
+			<font>font37</font>
+			<textcolor>white</textcolor>
+			<label>Starting Kodi…</label>
+			<visible>!System.Language(Greek)</visible>
+		</control>
+		<control type="label">
+			<centerleft>50%</centerleft>
+			<top>458</top>
+			<width>1000</width>
+			<height>68</height>
+			<align>center</align>
+			<aligny>center</aligny>
+			<font>font37</font>
+			<textcolor>white</textcolor>
+			<label>Εκκίνηση του Kodi…</label>
+			<visible>System.Language(Greek)</visible>
+		</control>
+		<control type="image">
+			<centerleft>50%</centerleft>
+			<top>556</top>
+			<width>68</width>
+			<height>68</height>
+			<aspectratio>keep</aspectratio>
+			<animation effect="rotate" end="-360" center="auto" time="1100" loop="true" reversible="false" condition="true">Conditional</animation>
+			<texture colordiffuse="button_focus">spinner.png</texture>
+		</control>
+	</controls>
 </window>
