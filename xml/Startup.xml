@@ -25,7 +25,7 @@
 			<aligny>center</aligny>
 			<font>font37</font>
 			<textcolor>white</textcolor>
-			<label>Starting Kodi…</label>
+			<label>Connecting Duskmate to Kodi…</label>
 			<visible>!System.Language(Greek)</visible>
 		</control>
 		<control type="label">
@@ -37,7 +37,7 @@
 			<aligny>center</aligny>
 			<font>font37</font>
 			<textcolor>white</textcolor>
-			<label>Εκκίνηση του Kodi…</label>
+			<label>Σύνδεση του Duskmate με το Kodi…</label>
 			<visible>System.Language(Greek)</visible>
 		</control>
 		<control type="image">
