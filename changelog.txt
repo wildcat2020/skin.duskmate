@@ -1,3 +1,7 @@
+[B]0.3.9[/B]
+
+- Removed the startup and playback hand-off screens so playback opens directly.
+
 [B]0.3.7[/B]
 
 - Added branded Kodi startup and Duskmate playback hand-off screens.
